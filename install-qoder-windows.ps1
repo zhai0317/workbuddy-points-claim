@@ -185,3 +185,4 @@ Write-Host ""
 Write-Host "卸载：" -ForegroundColor DarkGray
 Write-Host "  Unregister-ScheduledTask -TaskName `"$taskName`" -Confirm:`$false" -ForegroundColor DarkGray
 Write-Host ""
+

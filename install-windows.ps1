@@ -195,3 +195,4 @@ Write-Host "卸载（两个一起删）：" -ForegroundColor DarkGray
 Write-Host '  Unregister-ScheduledTask -TaskName "WorkBuddyAutoSignin" -Confirm:$false' -ForegroundColor DarkGray
 Write-Host '  Unregister-ScheduledTask -TaskName "WorkBuddyGrowthPoll" -Confirm:$false' -ForegroundColor DarkGray
 Write-Host ""
+

@@ -324,3 +324,4 @@ class UninstallerTests(InstallerHarness):
 
 if __name__ == "__main__":
     unittest.main()
+

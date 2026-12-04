@@ -50,3 +50,4 @@ fi
 echo
 echo "日志保留在 ${LOGDIR}（如需一并删除：rm -rf \"$LOGDIR\"）"
 echo "脚本文件未动，以后想恢复：bash install-qoder-macos.sh"
+

@@ -125,3 +125,4 @@ foreach ($n in @("WorkBuddyAutoSignin","WorkBuddyGrowthPoll","WorkBuddySigninDas
 }
 Write-Host "`n    Dashboard: http://127.0.0.1:18765/"
 Write-Host "    (If port 18765 is busy, edit PORT in dashboard_server.py)`n"
+

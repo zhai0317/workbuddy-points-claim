@@ -100,3 +100,4 @@ python signin.py silent-poll    # 轮询模式，空跑默认不写日志
 接口是从客户端逆向来的，客户端大版本更新后可能失效，先跑 `python signin.py status` 验证，不行就把任务暂停。不想用了在面板里停掉，或者跑 `uninstall-windows.ps1` 卸载。
 
 本项目与腾讯及 WorkBuddy 官方没有任何隶属关系。积分损失、账号异常、数据泄露之类的问题，作者和贡献者不承担责任——用之前自己想清楚。
+

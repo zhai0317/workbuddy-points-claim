@@ -146,3 +146,4 @@ Write-Host ("  删除 {0} 个 · 本就未装 {1} 个" -f $removed.Count, $absen
 Write-Host ""
 Write-Host "任务计划程序里没有残留；注册表、环境变量和脚本文件本来就没动过。" -ForegroundColor DarkGray
 Write-Host ("以后想恢复：powershell -ExecutionPolicy Bypass -File .\{0}" -f $installer) -ForegroundColor DarkGray
+
