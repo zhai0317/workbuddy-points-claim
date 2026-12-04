@@ -1,0 +1,11 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# WorkBuddy local workspace data (contains credentials / memory / automation config)
+.workbuddy/
+signin.log
+qoder_signin.log
+# 多账号凭据快照：本机登录凭据副本，绝不能提交
+accounts/
