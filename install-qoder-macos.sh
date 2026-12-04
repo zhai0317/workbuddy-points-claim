@@ -246,3 +246,4 @@ echo "    err.log 会出现 AUTH_REJECTED / 解密失败，打开一次桌面端
 echo "  · 首次运行可能弹出钥匙串授权框（读取 Qoder CN Safe Storage），"
 echo "    选「始终允许」后后台任务才不会卡住。"
 
+
