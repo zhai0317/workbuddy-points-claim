@@ -148,3 +148,4 @@ Write-Host "任务计划程序里没有残留；注册表、环境变量和脚�
 Write-Host ("以后想恢复：powershell -ExecutionPolicy Bypass -File .\{0}" -f $installer) -ForegroundColor DarkGray
 
 
+
